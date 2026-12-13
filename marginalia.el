@@ -169,6 +169,7 @@ matched case-sensitively."
 (defcustom marginalia-command-categories
   `((,#'imenu . imenu)
     (,#'recentf-open . file)
+    (,#'remove-hook . function)
     (,#'where-is . command))
   "Associate commands with a completion category.
 The value of `this-command' is used as key for the lookup."
