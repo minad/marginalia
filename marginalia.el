@@ -1228,9 +1228,8 @@ These annotations are skipped for remote paths."
   "Return original category reported by completion metadata."
   ;; Bypass our `marginalia--completion-metadata-get' advice.
   (when-let* ((cat (marginalia--orig-completion-metadata-get marginalia--metadata 'category)))
-    ;; Ignore some categories in order to ensure that the categories are refined
-    ;; by our classifiers, e.g., the category symbol is refined to function and
-    ;; variable. Also a hook is a function.
+    ;; Ignore some categories in order to ensure that the categories
+    ;; are refined to our categories function and variable.
     (and (not (memq cat '(symbol-help remove-hook))) cat)))
 
 (defun marginalia-classify-symbol ()
